@@ -46,7 +46,7 @@ title: Lecture Schedule
 |      | November 25, 2026  | Fall Break                                               |
 |      | November 27, 2026  | Fall Break                                               |
 | 14   | November 30, 2026  | [[Points, Lines, Vectors, Shapes]]                       |
-|      | December 2, 2026   | [[Convex Hull]]                                |
+|      | December 2, 2026   | [[Lectures/Convex Hull\|Convex Hull]]                    |
 |      | December 4, 2026   | In-class Contest                                         |
 | 15   | December 7, 2026   | [[Line Sweep]]                                           |
 |      | December 9, 2026   | Final Contest                                            |

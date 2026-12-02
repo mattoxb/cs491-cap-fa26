@@ -3,4 +3,7 @@
 
 ## Slides
 
-- [[convex-hull.pdf|Convex Hull Slides]]
+- [Slides](assets/reveal/convex-hull) for fullscreen
+- [[convex-hull.pdf|Convex Hull Slides (PDF)]]
+
+<iframe width="100%" height="500px" src="assets/reveal/convex-hull.html"></iframe>
